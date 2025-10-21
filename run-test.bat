@@ -1,0 +1,6 @@
+@echo off
+echo Installing axios for testing...
+call npm install axios
+
+echo Running API tests...
+node test-api.js

@@ -1,0 +1,51 @@
+### Register a new user
+POST http://localhost:3000/auth/register
+Content-Type: application/json
+
+{
+  "username": "testuser",
+  "email": "test@example.com",
+  "password": "password123"
+}
+
+### Login with the user
+POST http://localhost:3000/auth/login
+Content-Type: application/json
+
+{
+  "username": "testuser",
+  "password": "password123"
+}
+
+### Store the access token from the login response
+@accessToken = your_access_token_here
+
+### Create a new virtual machine
+POST http://localhost:3000/machines
+Authorization: Bearer {{accessToken}}
+Content-Type: application/json
+
+{
+  "hostname": "test-vm-01",
+  "password": "vm-password123",
+  "cpuCores": 2,
+  "memorySize": 4,
+  "diskSize": 50,
+  "os": "Ubuntu 20.04"
+}
+
+### Get all virtual machines
+GET http://localhost:3000/machines
+Authorization: Bearer {{accessToken}}
+
+### Get a specific virtual machine (replace vm_id with an actual ID)
+GET http://localhost:3000/machines/vm_id
+Authorization: Bearer {{accessToken}}
+
+### Refresh tokens
+POST http://localhost:3000/auth/refresh
+Content-Type: application/json
+
+{
+  "refreshToken": "your_refresh_token_here"
+}

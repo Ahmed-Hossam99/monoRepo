@@ -1,0 +1,3 @@
+@echo off
+echo Running data seeding script...
+node seed-data.js

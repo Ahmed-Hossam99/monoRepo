@@ -1,0 +1,21 @@
+{
+  "name": "@vm-platform/database",
+  "version": "0.0.1",
+  "description": "Database connections and schemas for VM Management Platform",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "jest"
+  },
+  "dependencies": {
+    "@nestjs/common": "^10.0.0",
+    "@nestjs/mongoose": "^10.0.0",
+    "mongoose": "^7.0.0"
+  },
+  "devDependencies": {
+    "@types/mongoose": "^5.11.96",
+    "@types/node": "^18.19.130",
+    "typescript": "^5.0.0"
+  }
+}
